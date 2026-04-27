@@ -1,0 +1,13 @@
+{
+  "authData": {
+    "username": "admin",
+    "password": "password123"
+  },
+  "BookingData":{
+    "id":"4"
+  },
+  "BookingbyName":{
+    "firstname": "Mark",
+    "lastname":"Jones"
+  }
+}
